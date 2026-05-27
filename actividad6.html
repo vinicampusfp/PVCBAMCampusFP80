@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Actividad 6</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos/cssActividad6.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                Actividad 6
+            </div>
+
+            <div class="nav-buttons">
+
+                <a href="index.html" class="home-btn">
+                    Inicio
+                </a>
+
+                <div class="dropdown">
+
+                    <button class="dropbtn" onclick="toggleMenu()">
+                        Navegación ▼
+                    </button>
+
+                    <div class="dropdown-content" id="menu">
+
+                        <a href="actividad1.html">Actividad 1</a>
+                        <a href="actividad2.html">Actividad 2</a>
+                        <a href="actividad3.html">Actividad 3</a>
+                        <a href="actividad4.html">Actividad 4</a>
+                        <a href="actividad5.html">Actividad 5</a>
+                        <a href="actividad6.html">Actividad 6</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+
+    <main class="actividad-container">
+
+        <section class="actividad-content">
+
+            <h1>
+                Investigación NAS (S.O.)
+            </h1>
+
+            <p>
+                Realizado por: Aitor Martínez, Pablo Vinicio Granda y Christian Bustos
+            </p>
+
+            <!-- ÍNDICE -->
+
+            <h2>
+                Índice
+            </h2>
+
+            <ul>
+
+                <li>Sistemas Operativos para NAS</li>
+                <li>Cómo implementar copias de seguridad en el NAS</li>
+                <li>Aplicaciones FTPS para subir archivos al NAS</li>
+
+            </ul>
+
+            <!-- SISTEMAS OPERATIVOS -->
+
+            <h2>
+                Sistemas Operativos para NAS
+            </h2>
+
+            <p>
+                <strong>TrueNAS SCALE:</strong>
+                Basado en Linux, es el estándar de la industria para profesionales y usuarios domésticos avanzados.
+                Utiliza sistema de archivos ZFS.
+            </p>
+
+            <img src="imagenes/ACT6_1.png" alt="ACT6_1">
+
+            <p>
+                <strong>Unraid:</strong>
+                Sistema operativo de pago. Permite mezclar discos duros de diferentes capacidades sin desperdiciar espacio.
+                Se ejecuta desde una memoria USB.
+            </p>
+
+            <img src="imagenes/ACT6_2.png" alt="ACT6_2">
+
+            <p>
+                <strong>OpenMediaVault:</strong>
+                Opción ligera y gratuita basada en Debian.
+                Diseñada para hardware de bajos recursos.
+            </p>
+
+            <img src="imagenes/ACT6_3.png" alt="ACT6_3">
+
+            <p>
+                <strong>Xpenology:</strong>
+                Proyecto comunitario que permite ejecutar el sistema operativo DSM de Synology.
+            </p>
+
+            <img src="imagenes/ACT6_4.png" alt="ACT6_4">
+
+            <!-- COPIAS DE SEGURIDAD -->
+
+            <h2>
+                Cómo implementar copias de seguridad en el NAS
+            </h2>
+
+            <p>
+                Configura la tolerancia a fallos (RAID):
+                Durante la instalación del sistema operativo, configura tus discos en RAID 1, 5, 6 o ZFS (RAIDZ).
+                Esto garantiza que si un disco duro se rompe físicamente, tus datos sigan intactos.
+            </p>
+
+
+            <p>
+                Automatiza respaldos locales:
+                Instala un software de sincronización en computadoras y celulares para enviar datos automáticamente al NAS.
+            </p>
+
+            <ul>
+
+                <li>Para PC/Mac: Kopia, Duplicati o Historial de Archivos de Windows.</li>
+
+                <li>Para fotos y móviles: Immich o Nextcloud para respaldos privados.</li>
+
+            </ul>
+
+
+            <p>
+                Programa instantáneas:
+                Si utilizas TrueNAS o sistemas con archivos Btrfs/ZFS,
+                puedes programar snapshots por hora o día.
+                Estas instantáneas protegen contra ataques de ransomware.
+            </p>
+
+
+            <p>
+                Respaldo externo:
+                Programa tareas automáticas para cifrar datos críticos y subirlos a la nube utilizando herramientas como
+                Rclone o Duplicacy.
+            </p>
+
+
+            <!-- FTPS -->
+
+            <h2>
+                Aplicaciones FTPS para subir archivos al NAS
+            </h2>
+
+            <p>
+                <strong>FileZilla Client:</strong>
+                Programa gratuito y de código abierto muy popular.
+                Compatible con conexiones FTPS explícitas e implícitas.
+            </p>
+
+
+            <p>
+                <strong>WinSCP:</strong>
+                Cliente exclusivo para Windows que permite sincronización automática,
+                scripts y administración sencilla de archivos.
+            </p>
+
+
+            <p>
+                <strong>Cyberduck:</strong>
+                Interfaz moderna y sencilla para Windows y macOS.
+                Permite administrar archivos NAS y servicios en la nube simultáneamente.
+            </p>
+
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Trabajo realizado por: Aitor Martínez, Pablo Vinicio Granda y Christian Bustos
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="jvscript/scriptActividad6.js"></script>
+
+</body>
+
+</html>
