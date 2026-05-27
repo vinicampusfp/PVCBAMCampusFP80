@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Actividad 5</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos/cssActividad5.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                Actividad 5
+            </div>
+
+            <div class="nav-buttons">
+
+                <a href="index.html" class="home-btn">
+                    Inicio
+                </a>
+
+                <div class="dropdown">
+
+                    <button class="dropbtn" onclick="toggleMenu()">
+                        Navegación ▼
+                    </button>
+
+                    <div class="dropdown-content" id="menu">
+
+                        <a href="actividad1.html">Actividad 1</a>
+                        <a href="actividad2.html">Actividad 2</a>
+                        <a href="actividad3.html">Actividad 3</a>
+                        <a href="actividad4.html">Actividad 4</a>
+                        <a href="actividad5.html">Actividad 5</a>
+                        <a href="actividad6.html">Actividad 6</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+
+    <main class="actividad-container">
+
+        <section class="actividad-content">
+
+            <h1>
+                Configuración de Servicios
+            </h1>
+
+            <p>
+                Realizado por: Pablo Vinicio Granda Taco, Christian Bustos y Aitor Martínez
+            </p>
+
+            <!-- ÍNDICE -->
+
+            <h2>
+                Índice
+            </h2>
+
+            <ul>
+
+                <li>Instalación del WEB</li>
+                <li>Instalar Servidor FTP</li>
+
+            </ul>
+
+            <!-- INSTALACIÓN WEB -->
+
+            <h2>
+                Instalación del WEB
+            </h2>
+
+            <p>
+                Instalaremos todo con super usuario.
+            </p>
+
+            <img src="imagenes/ACT5_1.png" alt="ACT5_1">
+
+            <p>
+                Instalamos Apache.
+            </p>
+
+            <img src="imagenes/ACT5_2.png" alt="ACT5_2">
+
+            <p>
+                Verificamos el estado del servicio.
+            </p>
+
+            <img src="imagenes/ACT5_4.png" alt="ACT5_4">
+
+            <p>
+                Habilitamos el inicio automático.
+            </p>
+
+            <img src="imagenes/ACT5_5.png" alt="ACT5_5">
+
+            <p>
+                Probamos el servidor WEB entrando por la IP del servidor.
+            </p>
+
+            <img src="imagenes/ACT5_6.png" alt="ACT5_6">
+
+            <!-- SERVIDOR FTP -->
+
+            <h2>
+                Instalación del Servidor FTP
+            </h2>
+
+            <p>
+                Instalamos VSFTPD.
+            </p>
+
+            <img src="imagenes/ACT5_7.png" alt="ACT5_7">
+
+            <p>
+                Iniciamos y habilitamos el servicio.
+            </p>
+
+            <img src="imagenes/ACT5_8.png" alt="ACT5_8">
+
+            <p>
+                Verificamos el estado del servicio.
+            </p>
+
+            <img src="imagenes/ACT5_9.png" alt="ACT5_9">
+
+            <p>
+                Abrimos los puertos en el firewall y verificamos los puertos.
+            </p>
+
+            <img src="imagenes/ACT5_10.png" alt="ACT5_10">
+
+            <p>
+                Revisamos la configuración de VSFTPD.
+            </p>
+
+            <img src="imagenes/ACT5_11.png" alt="ACT5_11">
+
+            <p>
+                Configuración utilizada:
+            </p>
+
+            <ul>
+
+                <li>anonymous_enable=NO</li>
+                <li>local_enable=YES</li>
+                <li>write_enable=YES</li>
+                <li>local_umask=022</li>
+                <li>dirmessage_enable=YES</li>
+                <li>use_localtime=YES</li>
+                <li>xferlog_enable=YES</li>
+                <li>connect_from_port_20=YES</li>
+                <li>chroot_local_user=YES</li>
+                <li>allow_writeable_chroot=YES</li>
+                <li>listen=NO</li>
+                <li>listen_ipv6=YES</li>
+
+            </ul>
+
+            <img src="imagenes/ACT5_12.png" alt="ACT5_12">
+
+            <p>
+                Instalamos y configuramos WinSCP.
+            </p>
+
+            <img src="imagenes/ACT5_13.png" alt="ACT5_13">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Trabajo realizado por: Pablo Vinicio Granda Taco, Christian Bustos y Aitor Martínez
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="jvscript/scriptActividad5.js"></script>
+
+</body>
+
+</html>

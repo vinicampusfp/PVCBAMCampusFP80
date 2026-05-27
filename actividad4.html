@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Actividad 4</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos/cssActividad4.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                Actividad 4
+            </div>
+
+            <div class="nav-buttons">
+
+                <a href="index.html" class="home-btn">
+                    Inicio
+                </a>
+
+                <div class="dropdown">
+
+                    <button class="dropbtn" onclick="toggleMenu()">
+                        Navegación ▼
+                    </button>
+
+                    <div class="dropdown-content" id="menu">
+
+                        <a href="actividad1.html">Actividad 1</a>
+                        <a href="actividad2.html">Actividad 2</a>
+                        <a href="actividad3.html">Actividad 3</a>
+                        <a href="actividad4.html">Actividad 4</a>
+                        <a href="actividad5.html">Actividad 5</a>
+                        <a href="actividad6.html">Actividad 6</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+
+    <main class="actividad-container">
+
+        <section class="actividad-content">
+
+            <h1>
+                Instalación y configuración de dispositivos de RED
+            </h1>
+
+            <p>
+                Realizado por: Pablo Vinicio Granda Taco, Christian Bustos y Aitor Martínez
+            </p>
+
+            <!-- CONFIGURACIÓN ROUTER -->
+
+            <h2>
+                Configuración del Router
+            </h2>
+
+            <p>
+                En Interfaces, en el apartado de VLAN, le damos al botón “+”.
+            </p>
+
+            <img src="imagenes/ACT4_1.png" alt="Configuración VLAN">
+
+            <p>
+                Ponemos el nombre de la VLAN, el ID y la interfaz.
+            </p>
+
+            <img src="imagenes/ACT4_2.png" alt="Configuración de VLAN">
+
+            <p>
+                En IP / Addresses se desplegará esta ventana donde le daremos al botón “+”.
+            </p>
+
+            <img src="imagenes/ACT4_3.png" alt="IP Addresses">
+
+            <p>
+                Ponemos la dirección IP y la VLAN que usaremos.
+            </p>
+
+            <img src="imagenes/ACT4_4.png" alt="Asignación IP">
+
+            <p>
+                Vemos que ya se agregó correctamente.
+            </p>
+
+            <img src="imagenes/ACT4_5.png" alt="VLAN agregada">
+
+            <p>
+                En IP / DHCP Server le damos a DHCP Setup.
+            </p>
+
+            <img src="imagenes/ACT4_6.png" alt="DHCP Setup">
+
+            <p>
+                Seleccionamos la VLAN que usaremos.
+            </p>
+
+            <img src="imagenes/ACT4_7.png" alt="Seleccionar VLAN">
+
+            <p>
+                Configuramos la IP de red.
+            </p>
+
+            <img src="imagenes/ACT4_8.png" alt="IP de red">
+
+            <p>
+                Configuramos la puerta de enlace.
+            </p>
+
+            <img src="imagenes/ACT4_9.png" alt="Gateway">
+
+            <p>
+                Ponemos la última IP que podremos usar.
+            </p>
+
+            <img src="imagenes/ACT4_10.png" alt="Rango DHCP">
+
+            <p>
+                Configuramos el DNS.
+            </p>
+
+            <img src="imagenes/ACT4_11.png" alt="DNS">
+
+            <p>
+                Configuramos el tiempo de concesión.
+            </p>
+
+            <img src="imagenes/ACT4_12.png" alt="Lease Time">
+
+            <p>
+                Vemos que la configuración fue aplicada correctamente.
+            </p>
+
+            <img src="imagenes/ACT4_13.png" alt="Configuración aplicada">
+
+            <!-- CONFIGURACIÓN SWITCH -->
+
+            <h2>
+                Configuración del Switch
+            </h2>
+
+            <p>
+                Conectamos el Switch al PC.
+            </p>
+
+
+
+            <p>
+                Configuramos una IP estática del mismo rango que el switch.
+            </p>
+
+            <img src="imagenes/ACT4_15.png" alt="IP estática">
+
+            <p>
+                En el navegador ponemos la puerta de enlace para acceder a la configuración e ingresamos usuario y contraseña.
+            </p>
+
+            <img src="imagenes/ACT4_16.png" alt="Acceso Switch">
+
+            <p>
+                Ponemos una nueva contraseña: Campusfp1234
+            </p>
+
+            <img src="imagenes/ACT4_17.png" alt="Nueva contraseña">
+
+            <p>
+                En el apartado L2 FEATURES, en la barra derecha, elegimos VLAN y la primera opción.
+                Luego damos clic en “Add”.
+            </p>
+
+            <img src="imagenes/ACT4_18.png" alt="Agregar VLAN">
+
+            <p>
+                Ponemos el ID, nombre, puerto trunk y los puertos que usaremos para la VLAN.
+                Después damos clic en Save.
+            </p>
+
+            <img src="imagenes/ACT4_19.png" alt="Configuración VLAN Switch">
+
+            <p>
+                Luego nos dirigimos a Port Config.
+            </p>
+
+            <img src="imagenes/ACT4_20.png" alt="Port Config">
+
+            <p>
+                Damos clic en Details.
+            </p>
+
+            <img src="imagenes/ACT4_21.png" alt="Details">
+
+            <p>
+                Verificamos que la configuración se aplicó correctamente.
+            </p>
+
+            <img src="imagenes/ACT4_22.png" alt="Configuración completada">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Trabajo realizado por: Pablo Vinicio Granda Taco, Christian Bustos y Aitor Martínez
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="jvscript/scriptActividad4.js"></script>
+
+</body>
+
+</html>
